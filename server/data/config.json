@@ -1,0 +1,20 @@
+{
+  "appName": "SOLARIS 3D",
+  "tagline": "Explore Beyond Imagination.",
+  "version": "1.0.0",
+  "simulation": {
+    "defaultSpeedIndex": 4,
+    "speeds": [
+      { "label": "Real time", "daysPerSecond": 0.0000115741 },
+      { "label": "1 hour / s", "daysPerSecond": 0.0416667 },
+      { "label": "6 hours / s", "daysPerSecond": 0.25 },
+      { "label": "1 day / s", "daysPerSecond": 1 },
+      { "label": "5 days / s", "daysPerSecond": 5 },
+      { "label": "2 weeks / s", "daysPerSecond": 14 },
+      { "label": "1 month / s", "daysPerSecond": 30.4375 },
+      { "label": "3 months / s", "daysPerSecond": 91.3125 },
+      { "label": "1 year / s", "daysPerSecond": 365.25 }
+    ],
+    "dateRange": { "min": "1800-01-01", "max": "2050-12-31" }
+  }
+}
